@@ -10,6 +10,7 @@
 
 <a href="https://www.linkedin.com/in/davi-morais-b558b2261"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn" height="40" /></a>
 <a href="https://github.com/DaviMoraisdev?tab=repositories"><img src="./assets/botoes/repositorios.svg" alt="Repositórios" height="40" /></a>
+<a href="mailto:davimorais063@gmail.com"><img src="./assets/botoes/email.svg" alt="E-mail" height="40" /></a>
 <a href="docs/certificacoes.md"><img src="./assets/botoes/linux-essentials.svg" alt="Certificado LPI Linux Essentials" height="40" /></a>
 
 </div>
@@ -112,13 +113,13 @@ Plataforma educacional em microsserviços, construída por fases desde maio de 2
 </td>
 <td width="50%" valign="top">
 
-### [Linux Essentials Labs](https://github.com/DaviMoraisdev/linux-essentials-labs)
+### [Simulados Linux Essentials](https://github.com/DaviMoraisdev/Linux_exam)
 
-Caderno de laboratório da preparação que resultou na aprovação no LPI Linux Essentials. VM Ubuntu Server montada do zero, diário semanal de comandos, shell scripts e simulados com apuração por tópico.
+Projeto aberto para quem se prepara para o LPI Linux Essentials (010-160). Simulador em português com 157 questões da comunidade traduzidas e adaptadas, provas cronometradas de 60 minutos, gabarito comentado, nota de treino ponderada por tópico e histórico de tentativas.
 
-`Ubuntu Server` `VirtualBox` `Bash` `SSH` `Docker`
+`HTML` `CSS` `JavaScript` `GitHub Pages`
 
-[Plano de estudos](https://github.com/DaviMoraisdev/linux-essentials-labs/blob/main/PLANO.md) · [Montagem do laboratório](https://github.com/DaviMoraisdev/linux-essentials-labs/blob/main/SETUP-LAB.md)
+[Abrir o simulado](https://davimoraisdev.github.io/Linux_exam/linux-essentials-d281-pt-br.html) · [Como estudar com ele](https://github.com/DaviMoraisdev/Linux_exam#readme)
 
 </td>
 </tr>
@@ -135,16 +136,8 @@ Outros repositórios: [Desenvolvimento-em-Python](https://github.com/DaviMoraisd
 <!-- Cards gerados pelos workflows em .github/workflows, sem depender de servidores externos -->
 <img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Resumo do perfil e contribuições do último ano" />
 
-<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="40%" alt="Linguagens mais usadas por commit" />
-<img src="./profile/streak.svg" width="58.5%" alt="Sequência de contribuições" />
-
-<br><br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake.svg" />
-  <img alt="Animação das contribuições do último ano" src="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake.svg" />
-</picture>
+<img src="./profile/linguagens.svg" width="37%" alt="Linguagens mais usadas" />
+<img src="./profile/streak.svg" width="61%" alt="Sequência de contribuições" />
 
 </div>
 
@@ -155,5 +148,6 @@ Outros repositórios: [Desenvolvimento-em-Python](https://github.com/DaviMoraisd
 **Aberto a oportunidades de estágio e vagas júnior em desenvolvimento, infraestrutura, suporte técnico e áreas correlatas de TI.**
 
 <a href="https://www.linkedin.com/in/davi-morais-b558b2261"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn" height="40" /></a>
+<a href="mailto:davimorais063@gmail.com"><img src="./assets/botoes/email.svg" alt="E-mail" height="40" /></a>
 
 </div>
