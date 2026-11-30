@@ -83,7 +83,9 @@ body = [
     embed("Linux-Dark", 22, 24, 64, "cr_"),
     f'<text x="104" y="44" style="font:600 20px {FONT}" fill="#E6EDF3">LPI Linux Essentials</text>',
     f'<text x="104" y="68" style="font:400 13px {FONT}" fill="#8B949E">Linux Professional Institute · Exame 010-160</text>',
-    f'<text x="104" y="90" style="font:400 13px {FONT}" fill="#8B949E">Aprovado em novembro de 2026</text>',
+    f'<text x="104" y="90" style="font:400 13px {FONT}" fill="#8B949E">Aprovado em 30/11/2026 · Validade vitalícia</text>',
+    f'<text class="selo" x="{W - 77}" y="88" text-anchor="middle" style="font:600 12px {FONT}" '
+    f'fill="#58A6FF">Ver certificado</text>',
     f'<rect class="selo" x="{W - 132}" y="40" width="110" height="28" rx="14" fill="#2DA44E"/>',
     f'<text class="selo" x="{W - 77}" y="59" text-anchor="middle" style="font:700 12px {FONT};letter-spacing:1px" '
     f'fill="#FFFFFF">CERTIFICADO</text>',
