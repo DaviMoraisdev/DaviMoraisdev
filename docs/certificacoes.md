@@ -22,7 +22,7 @@ A primeira etapa da trilha, o LPI Linux Essentials, foi concluída em novembro d
 |---|---|---|---|---|
 | ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 010-160 (versão 1.6) | Linux Professional Institute | Fundamentos de Linux | Novembro de 2026 |
 
-A preparação está registrada no repositório [linux-essentials-labs](https://github.com/DaviMoraisdev/linux-essentials-labs).
+Durante a preparação, desenvolvi o [simulador aberto de Linux Essentials](https://github.com/DaviMoraisdev/Linux_exam), em português, para apoiar outras pessoas que estudam para a mesma prova.
 
 ## Trilha principal
 
