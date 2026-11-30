@@ -26,7 +26,7 @@ Desenvolvimento Back-End
 Sistemas e Infraestrutura
   [x] Ambiente Linux com WSL2 e VM de laboratório
   [x] Docker Compose para bancos de dados e mensageria em ambiente local
-  [~] Fundamentos de Linux (LPI Linux Essentials)
+  [x] Fundamentos de Linux (LPI Linux Essentials, aprovado em novembro de 2026)
   [~] Integração contínua com GitHub Actions (hoje em dois dos sete serviços)
   [ ] Containerização dos serviços da aplicação com Dockerfile
   [ ] Implantação contínua
