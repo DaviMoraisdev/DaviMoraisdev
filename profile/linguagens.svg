@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200" role="img" aria-label="Linguagens mais usadas">
+<title>Linguagens mais usadas</title>
+<style>.titulo{font:600 16px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;fill:#58A6FF}.nome{font:400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;fill:#C9D1D9}.pct{font:400 12px 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif;fill:#8B949E}.item{opacity:0;animation:surge .5s ease forwards}.cresce{transform-origin:24px 0;animation:cresce .9s ease}@keyframes surge{to{opacity:1}}@keyframes cresce{from{transform:scaleX(0)}to{transform:scaleX(1)}}@media (prefers-reduced-motion:reduce){.item{animation:none;opacity:1}.cresce{animation:none}}</style>
+<rect x="0.5" y="0.5" width="299" height="199" rx="4.5" fill="#0D1117" stroke="#30363D"/>
+<text x="24" y="38" class="titulo">Linguagens mais usadas</text>
+<clipPath id="barra"><rect x="24" y="62" width="252" height="8" rx="4"/></clipPath>
+<rect x="24" y="62" width="252" height="8" rx="4" fill="#21262D"/>
+<g clip-path="url(#barra)" class="cresce">
+<rect x="24.00" y="62" width="226.37" height="8" fill="#3178c6"/>
+<rect x="249.77" y="62" width="14.80" height="8" fill="#3572A5"/>
+<rect x="263.97" y="62" width="7.46" height="8" fill="#4F5D95"/>
+<rect x="270.84" y="62" width="3.35" height="8" fill="#e34c26"/>
+<rect x="273.59" y="62" width="1.33" height="8" fill="#555555"/>
+<rect x="274.31" y="62" width="2.29" height="8" fill="#6E7681"/>
+</g>
+<g class="item" style="animation-delay:0.30s"><circle cx="29.0" cy="102" r="5" fill="#3178c6"/><text x="40.0" y="106"><tspan class="nome">TypeScript</tspan> <tspan class="pct">89,6%</tspan></text></g>
+<g class="item" style="animation-delay:0.42s"><circle cx="155.0" cy="102" r="5" fill="#3572A5"/><text x="166.0" y="106"><tspan class="nome">Python</tspan> <tspan class="pct">5,6%</tspan></text></g>
+<g class="item" style="animation-delay:0.54s"><circle cx="29.0" cy="132" r="5" fill="#4F5D95"/><text x="40.0" y="136"><tspan class="nome">PHP</tspan> <tspan class="pct">2,7%</tspan></text></g>
+<g class="item" style="animation-delay:0.66s"><circle cx="155.0" cy="132" r="5" fill="#e34c26"/><text x="166.0" y="136"><tspan class="nome">HTML</tspan> <tspan class="pct">1,1%</tspan></text></g>
+<g class="item" style="animation-delay:0.78s"><circle cx="29.0" cy="162" r="5" fill="#555555"/><text x="40.0" y="166"><tspan class="nome">C</tspan> <tspan class="pct">0,3%</tspan></text></g>
+<g class="item" style="animation-delay:0.90s"><circle cx="155.0" cy="162" r="5" fill="#6E7681"/><text x="166.0" y="166"><tspan class="nome">Outras</tspan> <tspan class="pct">0,7%</tspan></text></g>
+</svg>
