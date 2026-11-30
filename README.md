@@ -1,165 +1,159 @@
 <div align="center">
 
-# Davi Morais Silva
-
-**Desenvolvimento Back End · Infraestrutura · Junior QA · Sysadmin**
-
-Estudante de Análise e Desenvolvimento de Sistemas (3º período), em busca de **estágio ou primeira vaga júnior** em desenvolvimento, infraestrutura, suporte técnico e áreas correlatas de TI.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/assinatura-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/assinatura-light.svg" />
+  <img src="./assets/assinatura-dark.svg" alt="Davi Morais — Desenvolvimento, Infraestrutura e Linux" width="640" />
+</picture>
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-DaviMoraisdev-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/DaviMoraisdev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davi%20Morais-24292F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-morais-b558b2261)
+<a href="https://www.linkedin.com/in/davi-morais-b558b2261"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn" height="40" /></a>
+<a href="https://github.com/DaviMoraisdev?tab=repositories"><img src="./assets/botoes/repositorios.svg" alt="Repositórios" height="40" /></a>
+<a href="docs/certificacoes.md"><img src="./assets/botoes/linux-essentials.svg" alt="Certificado LPI Linux Essentials" height="40" /></a>
 
 </div>
 
 ---
 
-## Sobre
+<div align="center">
 
-Gosto de entender como os sistemas funcionam de ponta a ponta: como uma aplicação processa uma requisição, como serviços trocam informações, como os dados ficam consistentes e como o sistema operacional e o ambiente sustentam tudo isso em execução.
+## Sobre mim
 
-Por isso estudo em duas frentes que se complementam. No desenvolvimento, construo uma plataforma de e-commerce em microsserviços, por fases documentadas. Em sistemas, estudo Linux em máquina virtual própria, com um caderno de laboratório público, como preparação para a minha primeira certificação.
+<p>
+Estudante de <b>Análise e Desenvolvimento de Sistemas</b> (3º período)<br>
+Certificado <b>LPI Linux Essentials (010-160)</b>, aprovado em novembro de 2026<br>
+Desenvolvendo uma <b>plataforma de e-commerce em microsserviços</b> com Node.js e TypeScript<br>
+Estudo em duas frentes: <b>desenvolvimento back-end</b> e <b>sistemas Linux e infraestrutura</b><br>
+Em busca de <b>estágio ou primeira vaga júnior</b> em desenvolvimento, infraestrutura ou suporte
+</p>
 
-Essa combinação me permite contribuir tanto escrevendo código quanto montando ambientes, investigando problemas no terminal e documentando soluções. Estou aberto a começar por desenvolvimento, infraestrutura ou suporte.
+</div>
 
-Não tenho experiência profissional na área até o momento. Tudo o que está descrito abaixo vem de projetos pessoais e de estudo, com o código e a documentação disponíveis para consulta.
+---
+
+<div align="center">
+
+## Tecnologias
+
+**Desenvolvimento**
+
+<img src="./assets/tecnologias-desenvolvimento.svg" alt="TypeScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis, RabbitMQ, Jest" height="56" />
+
+**Sistemas e ferramentas**
+
+<img src="./assets/tecnologias-sistemas.svg" alt="Linux, Ubuntu, Bash, Docker, GitHub Actions, Git, GitHub" height="56" />
+
+<sub>Também em projetos de menor porte: Python, Next.js e React. Em estudo, ainda sem uso em projeto: Red Hat Enterprise Linux, Nginx e AWS.</sub>
+
+</div>
+
+---
+
+## Certificações
+
+| | Certificação | Exame | Situação | Data |
+|:---:|---|---|---|---|
+| <img src="./assets/icones/linux.svg" width="28" alt="" /> | **LPI Linux Essentials** | 010-160 | <img src="./assets/status/obtida.svg" height="20" alt="Obtida" /> | Novembro de 2026 |
+| <img src="./assets/icones/github.svg" width="28" alt="" /> | **GitHub Foundations** | GH-900 | <img src="./assets/status/planejada.svg" height="20" alt="Planejada" /> | Próxima etapa |
+| <img src="./assets/icones/redhat.svg" width="28" alt="" /> | **Red Hat RHCSA** | EX200 | <img src="./assets/status/planejada.svg" height="20" alt="Planejada" /> | A definir |
+
+A trilha completa, das certificações Red Hat e LPI até a AWS, está em [`docs/certificacoes.md`](docs/certificacoes.md). O roadmap de estudos fica em [`docs/roadmap.md`](docs/roadmap.md).
 
 ---
 
 ## O que consigo demonstrar
 
-**Desenvolvimento**
+<table>
+<tr>
+<th width="50%">Desenvolvimento</th>
+<th width="50%">Sistemas e Infraestrutura</th>
+</tr>
+<tr>
+<td valign="top">
 
-- **APIs REST em Node.js e TypeScript**, com Express, validação de entrada e erros padronizados.
-- **Autenticação e autorização** com hash de senha, JWT (access e refresh token), controle de acesso por papel e limite de tentativas de login.
-- **Bancos de dados e consistência**: PostgreSQL, MongoDB e Redis, com transações, constraints, reservas de estoque seguras sob concorrência e idempotência.
-- **Mensageria com RabbitMQ**: padrão outbox, consumo idempotente e fila de mensagens inválidas (dead-letter).
-- **Testes automatizados** unitários e de integração, com integração contínua no GitHub Actions.
+- APIs REST em **Node.js e TypeScript**, com validação de entrada e erros padronizados
+- **Autenticação** com hash de senha, JWT (access e refresh token) e controle de acesso por papel
+- **PostgreSQL, MongoDB e Redis**, com transações, constraints e idempotência
+- **Mensageria com RabbitMQ**: padrão outbox, consumo idempotente e dead-letter queue
+- **Testes** unitários, de integração e ponta a ponta, com CI no GitHub Actions
 
-**Sistemas, ambiente e suporte**
+</td>
+<td valign="top">
 
-- **Linux no terminal**, em laboratório: hierarquia de diretórios, permissões, usuários e grupos, processos, logs, rede básica, redirecionamento, filtros e shell script.
-- **Montagem de ambiente**: VM Ubuntu Server com LVM, acesso por SSH e snapshots; ambiente de desenvolvimento em WSL2; bancos e mensageria em containers com Docker Compose.
-- **Investigação de problemas**: leitura de logs e mensagens de erro, reprodução do defeito e registro da causa e da correção.
-- **Documentação técnica**: guias de instalação, instruções para executar os projetos e registro das decisões e dos erros encontrados.
+- **Linux no terminal**: diretórios, permissões, usuários e grupos, processos, logs e rede básica
+- **Shell script** em Bash para tarefas de estudo e automação simples
+- **Montagem de ambiente**: VM Ubuntu Server com LVM, SSH e snapshots; WSL2; Docker Compose
+- **Investigação de problemas**: leitura de logs, reprodução do defeito e registro da causa
+- **Documentação técnica**: guias de instalação, execução e registro de decisões
+
+</td>
+</tr>
+</table>
+
+<sub>Ainda não tenho experiência profissional na área. Os itens acima vêm de projetos pessoais e de estudo, com código e documentação abertos para consulta.</sub>
 
 ---
 
 ## Projetos em destaque
 
-### Plataforma de E-commerce com Microsserviços
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[Repositório](https://github.com/DaviMoraisdev/ecommerce-platform) · [README do projeto](https://github.com/DaviMoraisdev/ecommerce-platform#readme) · [Parecer técnico de outubro de 2026](https://github.com/DaviMoraisdev/ecommerce-platform/blob/main/docs/parecer-geral-2026-10.md)
+### [Plataforma de E-commerce](https://github.com/DaviMoraisdev/ecommerce-platform)
 
-Projeto educacional desenvolvido desde maio de 2026, em fases. As fases 1 a 4 (fundação, autenticação, catálogo e estoque, carrinho e pedidos) estão concluídas; a fase 5, de pagamentos, está em andamento. O sistema roda apenas em ambiente local e não está em produção.
+Plataforma educacional em microsserviços, construída por fases desde maio de 2026. Fases 1 a 4 concluídas (fundação, autenticação, catálogo e estoque, carrinho e pedidos); pagamentos em andamento. Roda em ambiente local.
 
-`Node.js` · `TypeScript` · `Express` · `PostgreSQL` · `Prisma` · `MongoDB` · `Redis` · `RabbitMQ` · `Jest` · `Docker Compose` · `GitHub Actions`
+`Node.js` `TypeScript` `PostgreSQL` `MongoDB` `Redis` `RabbitMQ` `Docker Compose`
 
-| Serviço | Situação | O que já faz |
-|---|---|---|
-| `auth-service` | Implementado | Registro com bcrypt, login com access e refresh token, papéis ADMIN, SELLER e BUYER, rate limit no login |
-| `product-service` | Implementado | Catálogo em MongoDB com busca, filtro, paginação, soft delete e cache de listagens em Redis |
-| `inventory-service` | Implementado | Reserva de estoque por pedido com `UPDATE` condicional, liberação idempotente e constraints `CHECK` no banco |
-| `cart-service` | Implementado | Carrinho em Redis, com preço consultado no catálogo e total calculado no servidor |
-| `order-service` | Implementado | Checkout como saga com compensação, `Idempotency-Key`, máquina de estados do pedido e outbox publicando no RabbitMQ |
-| `payment-service` | Parcial | API de pagamento e reembolso, webhook com verificação de assinatura, outbox, reconciliação e expiração de pagamentos |
-| `notification-service` | Parcial | Consome eventos de pedido com deduplicação em Redis e dead-letter queue; o envio real de e-mail ainda não existe |
-| `user-service`, API Gateway e frontend | Planejado | Ainda não implementados |
+[Documentação](https://github.com/DaviMoraisdev/ecommerce-platform#readme) · [Pendências conhecidas](https://github.com/DaviMoraisdev/ecommerce-platform/blob/main/docs/TECH_DEBT.md)
 
-**Sobre pagamentos.** O fluxo completo foi exercitado com um provedor simulado, usado em desenvolvimento e testes. Existe um adapter para a Stripe, testado com respostas HTTP simuladas; ele ainda não foi validado contra a API real da Stripe, etapa prevista para a continuação da fase 5.
+</td>
+<td width="50%" valign="top">
 
-**Testes e automação.** Os serviços têm testes unitários e de integração. O [workflow de CI](https://github.com/DaviMoraisdev/ecommerce-platform/blob/main/.github/workflows/ci.yml) executa typecheck, testes unitários, build e testes de integração contra PostgreSQL para `order-service` e `payment-service`; os demais serviços ainda são testados localmente. Não há implantação contínua. A [suíte ponta a ponta](https://github.com/DaviMoraisdev/ecommerce-platform/blob/main/e2e/README.md) cobre o fluxo carrinho, pedido e estoque, concorrência sem venda acima do estoque e o caminho assíncrono até o RabbitMQ, executada manualmente contra o ambiente local.
+### [Linux Essentials Labs](https://github.com/DaviMoraisdev/linux-essentials-labs)
 
-**Infraestrutura local.** O [`docker-compose.yml`](https://github.com/DaviMoraisdev/ecommerce-platform/blob/main/docker-compose.yml) sobe PostgreSQL, MongoDB, Redis e RabbitMQ. Os serviços da aplicação ainda rodam diretamente com Node.js; a containerização deles está planejada.
+Caderno de laboratório da preparação que resultou na aprovação no LPI Linux Essentials. VM Ubuntu Server montada do zero, diário semanal de comandos, shell scripts e simulados com apuração por tópico.
 
-As pendências conhecidas ficam registradas em [`docs/TECH_DEBT.md`](https://github.com/DaviMoraisdev/ecommerce-platform/blob/main/docs/TECH_DEBT.md).
+`Ubuntu Server` `VirtualBox` `Bash` `SSH` `Docker`
 
-### Linux Essentials Labs
+[Plano de estudos](https://github.com/DaviMoraisdev/linux-essentials-labs/blob/main/PLANO.md) · [Montagem do laboratório](https://github.com/DaviMoraisdev/linux-essentials-labs/blob/main/SETUP-LAB.md)
 
-[Repositório](https://github.com/DaviMoraisdev/linux-essentials-labs) · [Plano de estudos](https://github.com/DaviMoraisdev/linux-essentials-labs/blob/main/PLANO.md) · [Montagem do laboratório](https://github.com/DaviMoraisdev/linux-essentials-labs/blob/main/SETUP-LAB.md)
+</td>
+</tr>
+</table>
 
-Caderno de laboratório da preparação para o LPI Linux Essentials, mantido desde agosto de 2026. É experiência de estudo, não de administração de servidores em produção.
-
-`Ubuntu Server` · `VirtualBox` · `Bash` · `SSH` · `Docker`
-
-- VM Ubuntu Server montada do zero, com LVM, acesso por SSH e snapshot para restaurar o sistema depois de testes destrutivos.
-- Diário semanal com os comandos executados, as saídas e uma seção de correções do que foi anotado de forma errada.
-- Shell scripts escritos durante o estudo do objetivo de script do exame.
-- Simulados no formato da prova, com apuração por tópico.
-- Prática complementar no wargame OverTheWire Bandit (níveis 0 a 9).
-
-### Outros repositórios
-
-- [Desenvolvimento-em-Python](https://github.com/DaviMoraisdev/Desenvolvimento-em-Python): exercícios de um curso de Python, com fundamentos, orientação a objetos, tratamento de erros e um projeto final de controle de portaria com testes em `pytest`.
-- [Portfolio2026](https://github.com/DaviMoraisdev/Portfolio2026): código-fonte do meu portfólio pessoal em Next.js, React e TypeScript.
+Outros repositórios: [Desenvolvimento-em-Python](https://github.com/DaviMoraisdev/Desenvolvimento-em-Python) (exercícios de curso, com projeto final testado em `pytest`) e [Portfolio2026](https://github.com/DaviMoraisdev/Portfolio2026) (portfólio pessoal em Next.js).
 
 ---
-
-## Tecnologias
-
-**Utilizadas nos projetos acima**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-24292F?style=flat-square&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-24292F?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-24292F?style=flat-square&logo=express&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24292F?style=flat-square&logo=postgresql&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-24292F?style=flat-square&logo=prisma&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-24292F?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-24292F?style=flat-square&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-24292F?style=flat-square&logo=rabbitmq&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-24292F?style=flat-square&logo=jest&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker%20Compose-24292F?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-24292F?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-24292F?style=flat-square&logo=linux&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-24292F?style=flat-square&logo=gnubash&logoColor=white)
-![Git](https://img.shields.io/badge/Git-24292F?style=flat-square&logo=git&logoColor=white)
-
-Também em projetos de menor porte: Python, Next.js e React.
-
-**Em estudo ou planejadas, ainda sem uso em projeto**
-
-Administração de sistemas Red Hat, Nginx como API Gateway, containerização dos serviços com Dockerfile, AWS. Kubernetes, Terraform e Ansible aparecem apenas como metas de longo prazo no meu plano de estudos.
-
----
-
-## Estudo atual e certificações
-
-Ainda não tenho certificações obtidas.
-
-| Certificação | Situação | Previsão |
-|---|---|---|
-| ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | ![Em preparação](https://img.shields.io/badge/Em%20prepara%C3%A7%C3%A3o-1F6FEB?style=flat-square) | Novembro de 2026 |
-| ![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations-3D444D?style=flat-square&labelColor=24292F&logo=github&logoColor=white) | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | Próxima etapa |
-
-A trilha completa, com as certificações seguintes e as metas de longo prazo, está em [`docs/certificacoes.md`](docs/certificacoes.md). O roadmap de estudos e as ideias de projetos futuros estão em [`docs/roadmap.md`](docs/roadmap.md).
-
----
-
-## Atividade no GitHub
 
 <div align="center">
 
-<!-- Gerada diariamente pelo workflow .github/workflows/snake.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake.svg" />
-  <img alt="Contribuições do último ano" src="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake.svg" />
-</picture>
+## Estatísticas
+
+<!-- Cards gerados pelos workflows em .github/workflows, sem depender de servidores externos -->
+<img src="./profile-summary-card-output/github_dark/0-profile-details.svg" width="100%" alt="Resumo do perfil e contribuições do último ano" />
+
+<img src="./profile-summary-card-output/github_dark/2-most-commit-language.svg" width="40%" alt="Linguagens mais usadas por commit" />
+<img src="./profile/streak.svg" width="58.5%" alt="Sequência de contribuições" />
 
 <br><br>
 
-<!-- Gerados pelo workflow .github/workflows/profile-summary-cards.yml -->
-<img src="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" width="49%" alt="Repositórios por linguagem" />
-<img src="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/main/profile-summary-card-output/github_dark/3-stats.svg" width="49%" alt="Estatísticas do perfil" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake.svg" />
+  <img alt="Animação das contribuições do último ano" src="https://raw.githubusercontent.com/DaviMoraisdev/DaviMoraisdev/output/github-snake.svg" />
+</picture>
 
 </div>
 
 ---
 
-## Contato
+<div align="center">
 
-Aberto a oportunidades de **estágio** e **vagas júnior** em desenvolvimento, infraestrutura, suporte técnico e áreas correlatas de TI.
+**Aberto a oportunidades de estágio e vagas júnior em desenvolvimento, infraestrutura, suporte técnico e áreas correlatas de TI.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Davi%20Morais-24292F?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/davi-morais-b558b2261)
-[![Repositórios](https://img.shields.io/badge/Repositórios-GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/DaviMoraisdev?tab=repositories)
+<a href="https://www.linkedin.com/in/davi-morais-b558b2261"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn" height="40" /></a>
+
+</div>
