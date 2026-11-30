@@ -1,11 +1,10 @@
-"""Gera os elementos em pixel art do README do perfil.
+"""Gera os elementos em pixel art do README do perfil (título e botões de contato).
 
 Saídas em assets/:
   assinatura-dark.svg / assinatura-light.svg   cabeçalho animado
-  botoes/*.svg                                 botões de contato (LinkedIn, GitHub, e-mail) e credencial
-  icones/*.svg                                 símbolos das certificações
-  status/*.svg                                 selos de situação
-  tecnologias-*.svg                            fileiras de tecnologias
+  botoes/*.svg                                 botões de contato (LinkedIn, GitHub, e-mail)
+
+Os logos de tecnologias e certificações, no estilo original, ficam em gerar-icones.py.
 
 Dependências (fora do repositório):
   - Fonte Press Start 2P em TTF (OFL), ex.: @fontsource/press-start-2p convertida com fontTools
@@ -26,7 +25,7 @@ FONT_PATH, ICONS_DIR, OUT = sys.argv[1:4]
 FONT = ImageFont.truetype(FONT_PATH, 8)
 
 NAME = "Davi Morais"
-SUBTITLE = "DESENVOLVIMENTO · INFRAESTRUTURA · LINUX"
+SUBTITLE = "DESENVOLVIMENTO · INFRAESTRUTURA · SYSADMIN"
 
 
 # ---------------------------------------------------------------- utilitários
@@ -157,7 +156,7 @@ sub_bm = text_bitmap(SUBTITLE)
 name_w, name_h = len(name_bm[0]) * P, len(name_bm) * P
 sub_w, sub_h = len(sub_bm[0]) * SP, len(sub_bm) * SP
 
-W = 720
+W = 760
 top = 22
 name_x = (W - name_w) / 2
 sub_y = top + name_h + P + 30
@@ -203,7 +202,7 @@ for theme, c in THEMES.items():
 @keyframes blink{{0%{{opacity:1;transform:translateX({nchars * 8 * SP}px)}}50%{{opacity:0;transform:translateX({nchars * 8 * SP}px)}}}}
 @media (prefers-reduced-motion:reduce){{.c,.t{{animation:none;opacity:1}}.cur{{animation:none;opacity:1;transform:translateX({nchars * 8 * SP}px)}}}}
 """
-    write(f"assinatura-{theme}.svg", svg(W, H, body, f"{NAME} — Desenvolvimento, Infraestrutura e Linux", style))
+    write(f"assinatura-{theme}.svg", svg(W, H, body, f"{NAME} — Desenvolvimento, Infraestrutura e SysAdmin", style))
 
 # -------------------------------------------------------------------- botões
 BTN_H = 44
@@ -227,39 +226,5 @@ def button(fname, icon_name, label, border=BTN_BORDER, accent=None):
 button("linkedin", "LinkedIn", "LINKEDIN")
 button("repositorios", "Github-Dark", "GITHUB")
 button("email", "Gmail-Dark", "E-MAIL")
-button("linux-essentials", "Linux-Dark", "LPI LINUX ESSENTIALS", border="#2da44e")
-
-# ---------------------------------------------------- símbolos das certificações
-for fname, name in [("linux", "Linux-Dark"), ("github", "Github-Dark"), ("redhat", "RedHat-Dark")]:
-    write(f"icones/{fname}.svg", svg(28, 28, runs(icon(name), 0, 0, 1), fname))
-
-# ------------------------------------------------------------- selos de situação
-for fname, label, bg in [("obtida", "OBTIDA", "#2da44e"), ("planejada", "PLANEJADA", "#6e7781")]:
-    tp = 1.5
-    _, tw, th = text_rects(label, 0, 0, tp, "#ffffff")
-    w, h = tw + 18, 24
-    body = stepped_box(0, 0, w, h, 2, bg, bg)
-    rects, _, _ = text_rects(label, 9, (h - th) / 2, tp, "#ffffff")
-    write(f"status/{fname}.svg", svg(w, h, body + rects, label))
-
-# ------------------------------------------------------------ fileiras de ícones
-ROWS = {
-    "tecnologias-desenvolvimento": ["TypeScript", "NodeJS-Dark", "ExpressJS-Dark", "PostgreSQL-Dark", "Prisma",
-                                    "MongoDB", "Redis-Dark", "RabbitMQ-Dark", "Jest"],
-    "tecnologias-sistemas": ["Linux-Dark", "Ubuntu-Dark", "Bash-Dark", "Docker", "GithubActions-Dark", "Git", "Github-Dark"],
-}
-LABELS = {
-    "tecnologias-desenvolvimento": "TypeScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis, RabbitMQ, Jest",
-    "tecnologias-sistemas": "Linux, Ubuntu, Bash, Docker, GitHub Actions, Git, GitHub",
-}
-IP, GAP = 2, 12
-for fname, names in ROWS.items():
-    body = []
-    style = ".i{opacity:0;animation:pop .3s steps(3) forwards}@keyframes pop{0%{opacity:0;transform:translateY(6px)}100%{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.i{animation:none;opacity:1}}"
-    for k, n in enumerate(names):
-        rects = runs(icon(n), k * (28 * IP + GAP), 6, IP)
-        body.append(f'<g class="i" style="animation-delay:{k * 0.12:.2f}s">' + "".join(rects) + "</g>")
-    w = len(names) * (28 * IP + GAP) - GAP
-    write(f"{fname}.svg", svg(w, 28 * IP + 6, body, LABELS[fname], style))
 
 print("ok", W, H)
