@@ -2,7 +2,7 @@
 
 Saídas em assets/:
   assinatura-dark.svg / assinatura-light.svg   cabeçalho animado
-  botoes/*.svg                                 botões de contato e credencial
+  botoes/*.svg                                 botões de contato (LinkedIn, GitHub, e-mail) e credencial
   icones/*.svg                                 símbolos das certificações
   status/*.svg                                 selos de situação
   tecnologias-*.svg                            fileiras de tecnologias
@@ -226,6 +226,7 @@ def button(fname, icon_name, label, border=BTN_BORDER, accent=None):
 
 button("linkedin", "LinkedIn", "LINKEDIN")
 button("repositorios", "Github-Dark", "GITHUB")
+button("email", "Gmail-Dark", "E-MAIL")
 button("linux-essentials", "Linux-Dark", "LPI LINUX ESSENTIALS", border="#2da44e")
 
 # ---------------------------------------------------- símbolos das certificações
