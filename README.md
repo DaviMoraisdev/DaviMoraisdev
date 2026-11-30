@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/assinatura-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/assinatura-light.svg" />
-  <img src="./assets/assinatura-dark.svg" alt="Davi Morais — Desenvolvimento, Infraestrutura e Linux" width="640" />
+  <img src="./assets/assinatura-dark.svg" alt="Davi Morais — Desenvolvimento, Infraestrutura e SysAdmin" width="680" />
 </picture>
 
 <br>
@@ -11,7 +11,6 @@
 <a href="https://www.linkedin.com/in/davi-morais-b558b2261"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn" height="40" /></a>
 <a href="https://github.com/DaviMoraisdev?tab=repositories"><img src="./assets/botoes/repositorios.svg" alt="Repositórios" height="40" /></a>
 <a href="mailto:davimorais063@gmail.com"><img src="./assets/botoes/email.svg" alt="E-mail" height="40" /></a>
-<a href="docs/certificacoes.md"><img src="./assets/botoes/linux-essentials.svg" alt="Certificado LPI Linux Essentials" height="40" /></a>
 
 </div>
 
@@ -39,11 +38,13 @@ Em busca de <b>estágio ou primeira vaga júnior</b> em desenvolvimento, infraes
 
 **Desenvolvimento**
 
-<img src="./assets/tecnologias-desenvolvimento.svg" alt="TypeScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis, RabbitMQ, Jest" height="56" />
+<img src="./assets/tecnologias-desenvolvimento.svg" alt="TypeScript, Node.js, Express, PostgreSQL, Prisma, MongoDB, Redis, RabbitMQ, Jest" height="60" />
+
+<br>
 
 **Sistemas e ferramentas**
 
-<img src="./assets/tecnologias-sistemas.svg" alt="Linux, Ubuntu, Bash, Docker, GitHub Actions, Git, GitHub" height="56" />
+<img src="./assets/tecnologias-sistemas.svg" alt="Linux, Ubuntu, Bash, Docker, GitHub Actions, Git, GitHub" height="60" />
 
 <sub>Também em projetos de menor porte: Python, Next.js e React. Em estudo, ainda sem uso em projeto: Red Hat Enterprise Linux, Nginx e AWS.</sub>
 
@@ -53,11 +54,18 @@ Em busca de <b>estágio ou primeira vaga júnior</b> em desenvolvimento, infraes
 
 ## Certificações
 
-| | Certificação | Exame | Situação | Data |
+<div align="center">
+
+<a href="docs/certificacoes.md"><img src="./assets/credencial-linux-essentials.svg" alt="Certificação LPI Linux Essentials (010-160), aprovada em novembro de 2026" width="520" /></a>
+
+</div>
+
+**Próximas etapas**
+
+| | Certificação | Exame | Situação | Previsão |
 |:---:|---|---|---|---|
-| <img src="./assets/icones/linux.svg" width="28" alt="" /> | **LPI Linux Essentials** | 010-160 | <img src="./assets/status/obtida.svg" height="20" alt="Obtida" /> | Novembro de 2026 |
-| <img src="./assets/icones/github.svg" width="28" alt="" /> | **GitHub Foundations** | GH-900 | <img src="./assets/status/planejada.svg" height="20" alt="Planejada" /> | Próxima etapa |
-| <img src="./assets/icones/redhat.svg" width="28" alt="" /> | **Red Hat RHCSA** | EX200 | <img src="./assets/status/planejada.svg" height="20" alt="Planejada" /> | A definir |
+| <img src="./assets/icones/github.svg" width="28" alt="" /> | **GitHub Foundations** | GH-900 | <img src="./assets/status/planejada.svg" height="22" alt="Planejada" /> | Próxima etapa |
+| <img src="./assets/icones/redhat.svg" width="28" alt="" /> | **Red Hat RHCSA** | EX200 | <img src="./assets/status/planejada.svg" height="22" alt="Planejada" /> | A definir |
 
 A trilha completa, das certificações Red Hat e LPI até a AWS, está em [`docs/certificacoes.md`](docs/certificacoes.md). O roadmap de estudos fica em [`docs/roadmap.md`](docs/roadmap.md).
 
