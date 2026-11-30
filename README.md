@@ -56,7 +56,9 @@ Em busca de <b>estágio ou primeira vaga júnior</b> em desenvolvimento, infraes
 
 <div align="center">
 
-<a href="docs/certificacoes.md"><img src="./assets/credencial-linux-essentials.svg" alt="Certificação LPI Linux Essentials (010-160), aprovada em novembro de 2026" width="520" /></a>
+<a href="docs/certificados/lpi-linux-essentials.pdf"><img src="./assets/credencial-linux-essentials.svg" alt="Certificação LPI Linux Essentials (010-160), aprovada em 30/11/2026" width="520" /></a>
+
+[Certificado em PDF](docs/certificados/lpi-linux-essentials.pdf) · [Verificar na LPI](https://lpi.org/v/LPI000696009/742keknzvd)
 
 </div>
 

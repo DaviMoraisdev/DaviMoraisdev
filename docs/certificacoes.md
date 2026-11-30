@@ -18,9 +18,9 @@ A primeira etapa da trilha, o LPI Linux Essentials, foi concluída em novembro d
 
 ## Obtidas
 
-| Certificação | Código do exame | Emissor | Área | Aprovação |
-|---|---|---|---|---|
-| ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 010-160 (versão 1.6) | Linux Professional Institute | Fundamentos de Linux | Novembro de 2026 |
+| Certificação | Código do exame | Emissor | Área | Aprovação | Comprovação |
+|---|---|---|---|---|---|
+| ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 010-160 (versão 1.6) | Linux Professional Institute | Fundamentos de Linux | 30/11/2026 | [Certificado (PDF)](certificados/lpi-linux-essentials.pdf) · [Verificação na LPI](https://lpi.org/v/LPI000696009/742keknzvd) |
 
 Durante a preparação, desenvolvi o [simulador aberto de Linux Essentials](https://github.com/DaviMoraisdev/Linux_exam), em português, para apoiar outras pessoas que estudam para a mesma prova.
 
@@ -28,7 +28,7 @@ Durante a preparação, desenvolvi o [simulador aberto de Linux Essentials](http
 
 | Etapa | Certificação | Código do exame | Área | Situação | Previsão |
 |:---:|---|---|---|---|---|
-| 1 | ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 010-160 (versão 1.6) | Fundamentos de Linux | ![Obtida](https://img.shields.io/badge/Obtida-2DA44E?style=flat-square) | Aprovado em novembro de 2026 |
+| 1 | ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 010-160 (versão 1.6) | Fundamentos de Linux | ![Obtida](https://img.shields.io/badge/Obtida-2DA44E?style=flat-square) | Aprovado em 30/11/2026 |
 | 2 | ![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations-3D444D?style=flat-square&labelColor=24292F&logo=github&logoColor=white) | GH-900 | Versionamento e colaboração | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | 2026 / 2027 |
 | 3 | ![Red Hat RHCSA](https://img.shields.io/badge/Red%20Hat-RHCSA-3D444D?style=flat-square&labelColor=24292F&logo=redhat&logoColor=white) | EX200 | Administração de sistemas Red Hat | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
 | 4 | ![Red Hat RHCE](https://img.shields.io/badge/Red%20Hat-RHCE-3D444D?style=flat-square&labelColor=24292F&logo=redhat&logoColor=white) | EX294 | Automação de sistemas com Ansible | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
