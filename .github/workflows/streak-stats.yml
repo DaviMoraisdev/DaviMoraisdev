@@ -1,4 +1,4 @@
-name: Gerar card de sequência de contribuições
+name: Gerar cards de sequência e linguagens
 
 on:
   schedule:
@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - ".github/workflows/streak-stats.yml"
+      - "scripts/gerar-card-linguagens.py"
 
 jobs:
   build:
@@ -22,17 +23,26 @@ jobs:
       - name: Gerar card de sequência
         uses: DenverCoder1/github-readme-streak-stats@v1
         with:
-          # Tema escuro alinhado aos cards de github-profile-summary-cards, em português
+          # Tema escuro alinhado ao card de resumo do perfil, em português
           options: user=${{ github.repository_owner }}&theme=github-dark&locale=pt_BR&border=30363D&card_width=495&card_height=200
           path: profile/streak.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Publicar card
+      - name: Gerar card de linguagens
+        run: python3 scripts/gerar-card-linguagens.py profile/linguagens.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USUARIO: ${{ github.repository_owner }}
+          # Repositórios fora da contagem: o próprio perfil e o simulador (um único HTML de conteúdo)
+          EXCLUIR: DaviMoraisdev,Linux_exam
+          MAX_LINGUAGENS: "6"
+
+      - name: Publicar cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/streak.svg
-          git commit -m "Atualiza card de sequência de contribuições" || exit 0
+          git add profile/streak.svg profile/linguagens.svg
+          git commit -m "Atualiza cards de sequência e linguagens" || exit 0
           # O workflow de cards também publica na main; rebase evita rejeição do push
           git pull --rebase origin main
           git push
