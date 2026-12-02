@@ -1,0 +1,22 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"workbench.colorCustomizations": {
+			"activityBar.background": "#000000",
+			"titleBar.activeBackground": "#000000",
+			"titleBar.activeForeground": "#EFFEEF",
+			"titleBar.inactiveBackground": "#000000",
+			"titleBar.inactiveForeground": "#EFFEEF",
+			"statusBar.background": "#000000",
+			"statusBar.foreground": "#EFFEEF",
+			"statusBar.debuggingBackground": "#000000",
+			"statusBar.debuggingForeground": "#EFFEEF",
+			"statusBar.noFolderBackground": "#000000",
+			"statusBar.noFolderForeground": "#EFFEEF"
+		}
+	}
+}
