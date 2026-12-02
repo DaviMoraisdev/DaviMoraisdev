@@ -1,55 +1,96 @@
-# Trilha de Certificações
+# Roadmap de Certificações — 2026 a 2028
 
-[Voltar ao perfil](../README.md)
+**Aluno:** Davi (@DaviMoraisdev) · **Atualizado em:** 02/12/2026 · **Prazo pessoal:** fim de 2028
+**Plano detalhado do próximo ciclo:** `plano-certificacoes-dez-2026-abr-2027.md`
 
-Este documento reúne a trilha completa de certificações que pretendo seguir. Ela parte dos fundamentos de Linux, passa pela administração de sistemas Red Hat e LPI e avança para cloud na AWS.
+## 1. As certificações por nível
 
-A primeira etapa da trilha, o LPI Linux Essentials, foi concluída em novembro de 2026. As demais estão planejadas; estar planejada não equivale a ter a competência certificada.
-
-## Legenda de situação
-
-| Situação | Significado |
-|---|---|
-| ![Obtida](https://img.shields.io/badge/Obtida-2DA44E?style=flat-square) | Prova aprovada, com credencial emitida |
-| ![Em preparação](https://img.shields.io/badge/Em%20prepara%C3%A7%C3%A3o-1F6FEB?style=flat-square) | Estudo em andamento, com prova prevista |
-| ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | Faz parte da trilha, sem estudo iniciado |
-| ![Opcional](https://img.shields.io/badge/Opcional-6E7781?style=flat-square) | Complementar, sem data definida |
-| ![Longo prazo](https://img.shields.io/badge/Longo%20prazo-57606A?style=flat-square) | Exige experiência prática que ainda não tenho |
-
-## Obtidas
-
-| Certificação | Código do exame | Emissor | Área | Aprovação | Comprovação |
-|---|---|---|---|---|---|
-| ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 010-160 (versão 1.6) | Linux Professional Institute | Fundamentos de Linux | 30/11/2026 | [Certificado (PDF)](certificados/lpi-linux-essentials.pdf) · [Verificação na LPI](https://lpi.org/v/LPI000696009/742keknzvd) |
-
-Durante a preparação, desenvolvi o [simulador aberto de Linux Essentials](https://github.com/DaviMoraisdev/Linux_exam), em português, para apoiar outras pessoas que estudam para a mesma prova.
-
-## Trilha principal
-
-| Etapa | Certificação | Código do exame | Área | Situação | Previsão |
-|:---:|---|---|---|---|---|
-| 1 | ![LPI Linux Essentials](https://img.shields.io/badge/LPI-Linux%20Essentials-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 010-160 (versão 1.6) | Fundamentos de Linux | ![Obtida](https://img.shields.io/badge/Obtida-2DA44E?style=flat-square) | Aprovado em 30/11/2026 |
-| 2 | ![GitHub Foundations](https://img.shields.io/badge/GitHub-Foundations-3D444D?style=flat-square&labelColor=24292F&logo=github&logoColor=white) | GH-900 | Versionamento e colaboração | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | 2026 / 2027 |
-| 3 | ![Red Hat RHCSA](https://img.shields.io/badge/Red%20Hat-RHCSA-3D444D?style=flat-square&labelColor=24292F&logo=redhat&logoColor=white) | EX200 | Administração de sistemas Red Hat | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
-| 4 | ![Red Hat RHCE](https://img.shields.io/badge/Red%20Hat-RHCE-3D444D?style=flat-square&labelColor=24292F&logo=redhat&logoColor=white) | EX294 | Automação de sistemas com Ansible | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
-| 5 | ![LPI LPIC-1](https://img.shields.io/badge/LPI-LPIC--1-3D444D?style=flat-square&labelColor=24292F&logo=linux&logoColor=white) | 101-500 e 102-500 | Administração de sistemas Linux | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
-| 6 | ![AWS Cloud Practitioner](https://img.shields.io/badge/AWS-Cloud%20Practitioner-3D444D?style=flat-square&labelColor=24292F) | CLF-C02 | Fundamentos de cloud | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
-| 7 | ![AWS AI Practitioner](https://img.shields.io/badge/AWS-AI%20Practitioner-3D444D?style=flat-square&labelColor=24292F) | AIF-C01 | Inteligência artificial em cloud | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
-| 8 | ![AWS Developer Associate](https://img.shields.io/badge/AWS-Developer%20Associate-3D444D?style=flat-square&labelColor=24292F) | DVA-C02, substituído por DVA-C03 | Desenvolvimento em cloud | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
-| 9 | ![AWS Machine Learning Engineer Associate](https://img.shields.io/badge/AWS-Machine%20Learning%20Engineer%20Associate-3D444D?style=flat-square&labelColor=24292F) | MLA-C02 | Machine learning em cloud | ![Planejada](https://img.shields.io/badge/Planejada-6E7781?style=flat-square) | A definir |
-
-## Complementares (opcionais)
-
-| Certificação | Emissor | Área | Situação |
-|---|---|---|---|
-| ![Linux Foundation LFCS](https://img.shields.io/badge/Linux%20Foundation-LFCS-3D444D?style=flat-square&labelColor=24292F&logo=linuxfoundation&logoColor=white) | Linux Foundation | Administração de sistemas Linux | ![Opcional](https://img.shields.io/badge/Opcional-6E7781?style=flat-square) |
-| ![Mirantis Docker Certified Associate](https://img.shields.io/badge/Mirantis-Docker%20Certified%20Associate-3D444D?style=flat-square&labelColor=24292F&logo=docker&logoColor=white) | Mirantis | Containers | ![Opcional](https://img.shields.io/badge/Opcional-6E7781?style=flat-square) |
-
-## Objetivos de longo prazo
-
-Certificações que pressupõem proficiência técnica e experiência prática acumulada. Serão buscadas depois da trilha principal e de vivência real nas respectivas áreas.
-
-| Certificação | Código do exame | Área | Pré-requisito prático | Situação |
+| # | Certificação | Nível | Formato | Situação |
 |---|---|---|---|---|
-| ![HashiCorp Terraform Associate](https://img.shields.io/badge/HashiCorp-Terraform%20Associate-3D444D?style=flat-square&labelColor=24292F&logo=terraform&logoColor=white) | 004 | Infraestrutura como código | Provisionamento de infraestrutura em projetos reais | ![Longo prazo](https://img.shields.io/badge/Longo%20prazo-57606A?style=flat-square) |
-| ![CNCF CKA](https://img.shields.io/badge/CNCF-CKA-3D444D?style=flat-square&labelColor=24292F&logo=kubernetes&logoColor=white) | CKA | Orquestração de containers | Administração de clusters Kubernetes | ![Longo prazo](https://img.shields.io/badge/Longo%20prazo-57606A?style=flat-square) |
+| 1 | LPI Linux Essentials | 1 — Fundamentos | Múltipla escolha, conceitual | **Aprovado em 30/11/2026 (780 de 800)** |
+| 2 | AWS Cloud Practitioner | 1 — Fundamentos | Múltipla escolha, conceitual | Janeiro de 2027 |
+| 3 | GitHub Foundations | 1 — Fundamentos | Múltipla escolha, conceitual | Dezembro de 2026 |
+| 4 | AWS AI Practitioner | 1 — Fundamentos | Múltipla escolha, conceitual | Maio de 2027 |
+| 5 | HashiCorp Terraform Associate | 2 — Intermediário | Múltipla escolha, técnica | Longo prazo: 2028 |
+| 6 | Docker Certified Associate | 2 — Intermediário | Múltipla escolha, técnica | Opcional |
+| 7 | LPIC-1 (101 e 102) | 2 — Intermediário | Duas provas, muitos comandos e opções | Março e abril de 2027 |
+| 8 | AWS Developer Associate | 2 — Intermediário | Múltipla escolha, técnica | 2º semestre de 2027 |
+| 9 | AWS Solutions Architect Associate | 2 — Intermediário | Cenários longos, muitos serviços para comparar | 1º trimestre de 2028 |
+| 10 | AWS Machine Learning Engineer Associate | 3 — Avançado | Múltipla escolha, com base de ML e dados de fora da trilha principal | Depois de 2028 |
+| 11 | LFCS | 3 — Avançado | Prática no terminal | Opcional |
+| 12 | Red Hat RHCSA (EX200) | 3 — Avançado | Prática, cerca de 3 horas, sem internet | 2º semestre de 2027 |
+| 13 | CKA | 3 — Avançado | Prática de Kubernetes, tempo apertado | Longo prazo: fim de 2028 |
+| 14 | Red Hat RHCE | 3 — Avançado | Prática, exige o RHCSA, automação com Ansible | 2028 |
+
+A numeração segue o nível de dificuldade, não a ordem de estudo. A ordem de estudo está na seção 2.
+
+---
+
+## 2. Linha do tempo
+
+Mesma carga de referência do Linux Essentials e do ciclo atual: cerca de 10 horas por semana, ao lado do ADS.
+
+### 2026 e 2027
+
+| Período | Certificação | Nível | Por que neste ponto |
+|---|---|---|---|
+| Dez/2026 | **GitHub Foundations** | 1 | Ganho rápido: aproveita o uso diário de Git e GitHub |
+| Jan/2027 | **AWS Cloud Practitioner** | 1 | Primeira AWS e porta da trilha; depois dela, as próximas provas da AWS saem com 50% de desconto |
+| Fev a mar/2027 | **LPIC-1 101** | 2 | Continuação natural do Linux Essentials, com o conteúdo ainda fresco |
+| Mar a abr/2027 | **LPIC-1 102** | 2 | Em sequência com a 101: o certificado só existe com as duas |
+| Mai/2027 | **AWS AI Practitioner** | 1 | Prova leve depois do LPIC-1, com o desconto da AWS e a base do Cloud Practitioner ainda fresca |
+| Jun a ago/2027 | **AWS Developer Associate** | 2 | A mais alinhada ao seu trabalho de back-end (Lambda, API Gateway, DynamoDB, SDK, CI/CD). Aprovada, ela também renova o Cloud Practitioner |
+| Set a dez/2027 | **RHCSA** | 3 | Primeira prova prática. Chega depois do LPIC-1, com a VM Rocky Linux já montada |
+
+### 2028
+
+| Período | Certificação | Nível | Por que neste ponto |
+|---|---|---|---|
+| Jan a mar/2028 | **AWS Solutions Architect Associate** | 2 | Depois do Developer Associate, que já cobre boa parte dos serviços dela |
+| Abr a mai/2028 | **Terraform Associate** | 2 | Infraestrutura como código aplicada à AWS que você já conhece |
+| Jun a set/2028 | **RHCE** | 3 | Exige o RHCSA; Ansible fecha a trilha Red Hat |
+| Out a dez/2028 | **CKA** ou **AWS ML Engineer Associate** | 3 | Uma vaga para escolher em 2028, conforme o rumo da carreira: Kubernetes e plataforma, ou dados e ML |
+
+**Resultado em dezembro de 2028:** 11 certificações, contando o Linux Essentials, se a linha do tempo se mantiver. Ficam para depois de 2028 a outra opção da última vaga (CKA ou ML Engineer) e as duas opcionais.
+
+---
+
+## 3. As opcionais
+
+| Certificação | Recomendação | Motivo |
+|---|---|---|
+| **LFCS** | Pular, salvo se aparecer exigência de mercado | Prova prática que cobre quase o mesmo terreno do RHCSA e do LPIC-1. Com os dois, acrescenta pouco ao currículo |
+| **Docker Certified Associate** | Só se sobrar espaço | A Mirantis ainda oferece a prova, mas o guia público usa termos do antigo Docker Enterprise, a validade é de 2 anos e a CKA cobre contêineres com mais peso no mercado. Se entrar, o melhor encaixe é logo antes da CKA |
+
+---
+
+## 4. Validade e renovação
+
+| Certificação | Validade | Como renova |
+|---|---|---|
+| Linux Essentials | Vitalícia | — |
+| GitHub Foundations | Sem expiração | — |
+| LPIC-1 | 5 anos | Nova prova ou certificação LPI de nível superior |
+| AWS (todas) | 3 anos | Uma Associate aprovada renova a Cloud Practitioner; a ML Engineer Associate renova a AI Practitioner |
+
+Por isso a ordem das AWS importa: com o Developer Associate em 2027 e o Solutions Architect em 2028, as fundamentais se mantêm válidas sem prova extra.
+
+---
+
+## 5. Riscos do roadmap
+
+| Risco | Mitigação |
+|---|---|
+| **Orçamento.** As Associate da AWS, as Red Hat e a CKA custam bem mais que as fundamentais | Uma prova por bloco, comprada no começo dele; o desconto de 50% da AWS em toda prova depois da primeira; promoções conferidas antes de cada compra |
+| **Semestres do ADS** | Cada bloco tem uma semana de folga; se um bloco escorregar, a data seguinte anda junto e o plano registra a nova data |
+| **Provas práticas (RHCSA, RHCE, CKA)** | Não se preparam com simulado de múltipla escolha: exigem laboratório cronometrado. O método V do Linux Essentials é a base |
+| **Rotina de onze provas em dois anos** | Pausas planejadas no fim de cada ano e depois de cada prova de nível 3 |
+
+---
+
+## Fontes
+
+- [AWS — Certified Cloud Practitioner](https://aws.amazon.com/certification/certified-cloud-practitioner/)
+- [AWS — Certified AI Practitioner](https://aws.amazon.com/certification/certified-ai-practitioner/)
+- [Mirantis — Docker Certified Associate](https://training.mirantis.com/certification/dca-certification-exam/)
+- [LPI — LPIC-1 Overview](https://www.lpi.org/our-certifications/lpic-1-overview/)
