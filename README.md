@@ -11,6 +11,7 @@
 <a href="https://www.linkedin.com/in/davi-morais-b558b2261"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn" height="40" /></a>
 <a href="https://github.com/DaviMoraisdev?tab=repositories"><img src="./assets/botoes/repositorios.svg" alt="Repositórios" height="40" /></a>
 <a href="mailto:davimorais063@gmail.com"><img src="./assets/botoes/email.svg" alt="E-mail" height="40" /></a>
+<a href="docs/curriculo/Davi-Morais-Silva-Curriculo-Infraestrutura.pdf"><img src="./assets/botoes/curriculo.svg" alt="Currículo em PDF" height="40" /></a>
 
 </div>
 
@@ -159,5 +160,6 @@ Outros repositórios: [Desenvolvimento-em-Python](https://github.com/DaviMoraisd
 
 <a href="https://www.linkedin.com/in/davi-morais-b558b2261"><img src="./assets/botoes/linkedin.svg" alt="LinkedIn" height="40" /></a>
 <a href="mailto:davimorais063@gmail.com"><img src="./assets/botoes/email.svg" alt="E-mail" height="40" /></a>
+<a href="docs/curriculo/Davi-Morais-Silva-Curriculo-Infraestrutura.pdf"><img src="./assets/botoes/curriculo.svg" alt="Currículo em PDF" height="40" /></a>
 
 </div>
