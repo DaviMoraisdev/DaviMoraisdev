@@ -2,7 +2,7 @@
 
 Saídas em assets/:
   assinatura-dark.svg / assinatura-light.svg   cabeçalho animado
-  botoes/*.svg                                 botões de contato (LinkedIn, GitHub, e-mail)
+  botoes/*.svg                                 botões de contato (LinkedIn, GitHub, e-mail, currículo)
 
 Os logos de tecnologias e certificações, no estilo original, ficam em gerar-icones.py.
 
@@ -29,8 +29,36 @@ SUBTITLE = "DESENVOLVIMENTO · INFRAESTRUTURA · SYSADMIN"
 
 
 # ---------------------------------------------------------------- utilitários
+ACUTE = {"Á": "A", "É": "E", "Í": "I", "Ó": "O", "Ú": "U"}
+
+
 def text_bitmap(text):
-    """Rasteriza o texto na grade nativa de 8 px da fonte, sem suavização."""
+    """Rasteriza o texto na grade nativa de 8 px da fonte, sem suavização.
+
+    Letras maiúsculas com acento agudo são desenhadas como a letra base mais um
+    acento de 2 pixels acima, porque o glifo acentuado da fonte comprime a letra.
+    Nesse caso o bitmap ganha 2 linhas no topo (ver accent_rows).
+    """
+    base = "".join(ACUTE.get(ch, ch) for ch in text)
+    rows = _raster(base)
+    marks = [i for i, ch in enumerate(text) if ch in ACUTE]
+    if not marks:
+        return rows
+    width = len(rows[0])
+    top = [[False] * width for _ in range(2)]
+    for i in marks:
+        cols = [x for x in range(i * 8, min(i * 8 + 8, width)) if any(r[x] for r in rows)]
+        c = (cols[0] + cols[-1]) // 2
+        top[0][c + 1] = True
+        top[1][c] = True
+    return top + rows
+
+
+def accent_rows(text):
+    return 2 if any(ch in ACUTE for ch in text) else 0
+
+
+def _raster(text):
     w = len(text) * 8 + 2
     im = Image.new("1", (w, 10), 0)
     d = ImageDraw.Draw(im)
@@ -204,6 +232,44 @@ for theme, c in THEMES.items():
 """
     write(f"assinatura-{theme}.svg", svg(W, H, body, f"{NAME} — Desenvolvimento, Infraestrutura e SysAdmin", style))
 
+# ------------------------------------------------------------ ícone de currículo
+def cv_icon():
+    """Ícone original de currículo em pixel art (28 x 28): folha com dobra, foto e linhas."""
+    BG, W, F, A, L, G = "#242938", "#e6edf3", "#9aa4b1", "#58a6ff", "#6e7781", "#3fb950"
+    n = 28
+    g = [[None] * n for _ in range(n)]
+    r = 4.5
+    for y in range(n):  # fundo com cantos arredondados, como os demais ícones
+        for x in range(n):
+            cx = min(max(x + .5, r), n - r)
+            cy = min(max(y + .5, r), n - r)
+            if (x + .5 - cx) ** 2 + (y + .5 - cy) ** 2 <= r * r:
+                g[y][x] = BG
+    for y in range(4, 24):  # folha
+        for x in range(7, 21):
+            g[y][x] = W
+    for y in range(4, 9):  # dobra no canto superior direito
+        for x in range(16, 21):
+            g[y][x] = BG if (x - 16) > (y - 4) else F
+    for y in range(6, 11):  # cabeça
+        for x in range(10, 15):
+            if not ((y in (6, 10)) and (x in (10, 14))):
+                g[y][x] = A
+    for y in range(12, 15):  # ombros
+        for x in range(9, 16):
+            if not (y == 12 and x in (9, 15)):
+                g[y][x] = A
+    for x in range(17, 20):  # dados ao lado da foto
+        g[10][x] = L
+        g[13][x] = L
+    for x in range(9, 19):  # título de seção e linhas de texto
+        g[17][x] = G
+        g[19][x] = L
+    for x in range(9, 16):
+        g[21][x] = L
+    return g
+
+
 # -------------------------------------------------------------------- botões
 BTN_H = 44
 BTN_BG, BTN_BORDER, BTN_TEXT = "#0d1117", "#30363d", "#e6edf3"
@@ -211,14 +277,15 @@ BTN_BG, BTN_BORDER, BTN_TEXT = "#0d1117", "#30363d", "#e6edf3"
 
 def button(fname, icon_name, label, border=BTN_BORDER, accent=None):
     ip = 1  # ícone 28 x 28
-    ig = icon(icon_name)
+    ig = icon_name if isinstance(icon_name, list) else icon(icon_name)
     tp = 2
     _, tw, th = text_rects(label, 0, 0, tp, BTN_TEXT)
     pad = 12
     w = pad + 28 * ip + 10 + tw + pad + (0 if not accent else 0)
     body = stepped_box(0, 0, w, BTN_H, 2, BTN_BG, border)
     body += runs(ig, pad, (BTN_H - 28) / 2, ip)
-    rects, _, _ = text_rects(label, pad + 28 + 10, (BTN_H - th) / 2, tp, accent or BTN_TEXT)
+    extra = accent_rows(label) * tp  # acento fica acima da linha das maiúsculas
+    rects, _, _ = text_rects(label, pad + 28 + 10, (BTN_H - (th - extra)) / 2 - extra, tp, accent or BTN_TEXT)
     body += rects
     write(f"botoes/{fname}.svg", svg(w, BTN_H, body, label))
 
@@ -226,5 +293,6 @@ def button(fname, icon_name, label, border=BTN_BORDER, accent=None):
 button("linkedin", "LinkedIn", "LINKEDIN")
 button("repositorios", "Github-Dark", "GITHUB")
 button("email", "Gmail-Dark", "E-MAIL")
+button("curriculo", cv_icon(), "CURRÍCULO")
 
 print("ok", W, H)
