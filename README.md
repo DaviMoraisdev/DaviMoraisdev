@@ -23,7 +23,7 @@
 
 <p>
 Estudante de <b>Análise e Desenvolvimento de Sistemas</b> (3º período)<br>
-Certificado <b>LPI Linux Essentials (010-160)</b>, aprovado em novembro de 2026<br>
+Certificado <b>LPI Linux Essentials (010-160)</b>, aprovado com 780 de 800 pontos<br>
 Desenvolvendo uma <b>plataforma de e-commerce em microsserviços</b> com Node.js e TypeScript<br>
 Estudo em duas frentes: <b>desenvolvimento back-end</b> e <b>sistemas Linux e infraestrutura</b><br>
 Em busca de <b>estágio ou primeira vaga júnior</b> em desenvolvimento, infraestrutura ou suporte
@@ -57,7 +57,7 @@ Em busca de <b>estágio ou primeira vaga júnior</b> em desenvolvimento, infraes
 
 <div align="center">
 
-<a href="docs/certificados/lpi-linux-essentials.pdf"><img src="./assets/credencial-linux-essentials.svg" alt="Certificação LPI Linux Essentials (010-160), aprovada em 30/11/2026" width="520" /></a>
+<a href="docs/certificados/lpi-linux-essentials.pdf"><img src="./assets/credencial-linux-essentials.svg" alt="Certificação LPI Linux Essentials (010-160), aprovada em 30/11/2026 com 780 de 800 pontos" width="520" /></a>
 
 [Certificado em PDF](docs/certificados/lpi-linux-essentials.pdf) · [Verificar na LPI](https://lpi.org/v/LPI000696009/742keknzvd)
 
@@ -67,8 +67,9 @@ Em busca de <b>estágio ou primeira vaga júnior</b> em desenvolvimento, infraes
 
 | | Certificação | Exame | Situação | Previsão |
 |:---:|---|---|---|---|
-| <img src="./assets/icones/github.svg" width="28" alt="" /> | **GitHub Foundations** | GH-900 | <img src="./assets/status/planejada.svg" height="22" alt="Planejada" /> | Próxima etapa |
-| <img src="./assets/icones/redhat.svg" width="28" alt="" /> | **Red Hat RHCSA** | EX200 | <img src="./assets/status/planejada.svg" height="22" alt="Planejada" /> | A definir |
+| <img src="./assets/icones/github.svg" width="28" alt="" /> | **GitHub Foundations** | GH-900 | <img src="./assets/status/planejada.svg" height="22" alt="Planejada" /> | Dezembro de 2026 |
+| <img src="./assets/icones/aws.svg" width="28" alt="" /> | **AWS Certified Cloud Practitioner** | CLF-C02 | <img src="./assets/status/planejada.svg" height="22" alt="Planejada" /> | Janeiro de 2027 |
+| <img src="./assets/icones/linux.svg" width="28" alt="" /> | **LPIC-1** | 101-500 e 102-500 | <img src="./assets/status/planejada.svg" height="22" alt="Planejada" /> | Março e abril de 2027 |
 
 A trilha completa, das certificações Red Hat e LPI até a AWS, está em [`docs/certificacoes.md`](docs/certificacoes.md). O roadmap de estudos fica em [`docs/roadmap.md`](docs/roadmap.md).
 
@@ -93,11 +94,12 @@ A trilha completa, das certificações Red Hat e LPI até a AWS, está em [`docs
 </td>
 <td valign="top">
 
-- **Linux no terminal**: diretórios, permissões, usuários e grupos, processos, logs e rede básica
-- **Shell script** em Bash para tarefas de estudo e automação simples
-- **Montagem de ambiente**: VM Ubuntu Server com LVM, SSH e snapshots; WSL2; Docker Compose
-- **Investigação de problemas**: leitura de logs, reprodução do defeito e registro da causa
-- **Documentação técnica**: guias de instalação, execução e registro de decisões
+- **Administração Linux**: Ubuntu Server, usuários e grupos, permissões, SSH e armazenamento com LVM
+- **Diagnóstico de sistemas**: processos, uso de memória e disco e análise de logs com `journalctl`
+- **Redes**: interfaces, rota padrão, conectividade e resolução DNS em VM com rede NAT
+- **Automação**: Bash, scripts de backup com `tar`, Git e GitHub Actions
+- **Virtualização e contêineres**: VirtualBox, recuperação por snapshot, Docker e Docker Compose
+- **Documentação técnica**: procedimentos de montagem e recuperação, guias de execução e registro de decisões
 
 </td>
 </tr>
@@ -136,7 +138,7 @@ Projeto aberto para quem se prepara para o LPI Linux Essentials (010-160). Simul
 </tr>
 </table>
 
-Outros repositórios: [Desenvolvimento-em-Python](https://github.com/DaviMoraisdev/Desenvolvimento-em-Python) (exercícios de curso, com projeto final testado em `pytest`) e [Portfolio2026](https://github.com/DaviMoraisdev/Portfolio2026) (portfólio pessoal em Next.js).
+Outros repositórios: [Laboratório de Administração Linux](https://github.com/DaviMoraisdev/linux-essentials-labs) (VM Ubuntu Server com SSH e LVM, diagnóstico, script de backup e recuperação por snapshot), [Desenvolvimento-em-Python](https://github.com/DaviMoraisdev/Desenvolvimento-em-Python) (exercícios de curso, com projeto final testado em `pytest`) e [Portfolio2026](https://github.com/DaviMoraisdev/Portfolio2026) (portfólio pessoal em Next.js).
 
 ---
 
