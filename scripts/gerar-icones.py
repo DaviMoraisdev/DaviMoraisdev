@@ -65,7 +65,7 @@ for fname, (names, label) in ROWS.items():
     write(f"{fname}.svg", svg(w, SIZE + TOP, body, label, POP))
 
 # ---------------------------------------------------------- logos das certificações
-for fname, name in [("linux", "Linux-Dark"), ("github", "Github-Dark"), ("redhat", "RedHat-Dark")]:
+for fname, name in [("linux", "Linux-Dark"), ("github", "Github-Dark"), ("redhat", "RedHat-Dark"), ("aws", "AWS-Dark")]:
     write(f"icones/{fname}.svg", svg(28, 28, [embed(name, 0, 0, 28, "c_")], fname))
 
 # --------------------------------------------------------------- selos de situação
@@ -77,17 +77,18 @@ for fname, label, bg in [("obtida", "Obtida", "#2DA44E"), ("planejada", "Planeja
     write(f"status/{fname}.svg", svg(w, 22, body, label))
 
 # ------------------------------------------------------- cartão da certificação obtida
-W, H = 520, 112
+W, H = 520, 134
 body = [
     f'<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="10" fill="#0D1117" stroke="#2DA44E" stroke-width="2"/>',
-    embed("Linux-Dark", 22, 24, 64, "cr_"),
+    embed("Linux-Dark", 22, 35, 64, "cr_"),
     f'<text x="104" y="44" style="font:600 20px {FONT}" fill="#E6EDF3">LPI Linux Essentials</text>',
     f'<text x="104" y="68" style="font:400 13px {FONT}" fill="#8B949E">Linux Professional Institute · Exame 010-160</text>',
-    f'<text x="104" y="90" style="font:400 13px {FONT}" fill="#8B949E">Aprovado em 30/11/2026 · Validade vitalícia</text>',
-    f'<text class="selo" x="{W - 77}" y="88" text-anchor="middle" style="font:600 12px {FONT}" '
+    f'<text x="104" y="90" style="font:400 13px {FONT}" fill="#8B949E">Aprovado em 30/11/2026 · Nota 780 de 800</text>',
+    f'<text x="104" y="112" style="font:400 13px {FONT}" fill="#8B949E">Validade vitalícia</text>',
+    f'<text class="selo" x="{W - 77}" y="96" text-anchor="middle" style="font:600 12px {FONT}" '
     f'fill="#58A6FF">Ver certificado</text>',
-    f'<rect class="selo" x="{W - 132}" y="40" width="110" height="28" rx="14" fill="#2DA44E"/>',
-    f'<text class="selo" x="{W - 77}" y="59" text-anchor="middle" style="font:700 12px {FONT};letter-spacing:1px" '
+    f'<rect class="selo" x="{W - 132}" y="46" width="110" height="28" rx="14" fill="#2DA44E"/>',
+    f'<text class="selo" x="{W - 77}" y="65" text-anchor="middle" style="font:700 12px {FONT};letter-spacing:1px" '
     f'fill="#FFFFFF">CERTIFICADO</text>',
 ]
 style = (".selo{opacity:0;animation:surge .6s ease .4s forwards}"
